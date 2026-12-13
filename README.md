@@ -268,6 +268,8 @@ When the user asks Codex to add a card, Codex should follow this repo workflow:
 2. Preserve the current schema used in `cards.json`.
 3. Set `"note": null` unless the user explicitly provides a note.
 4. Set `"auto": true` only when the parallel indicates `AUTO` or autograph.
+   Set `"autoType": "On Card"` only when explicitly requested. Omit `autoType`
+   for sticker or unspecified autographs; do not set it to `"Sticker"`.
 5. Set `"relic": true` only when the card is a relic. Include `relicType` only
    when the user provides it.
 6. Use the correct existing `parallelColor` from `cards.json` when the user says
