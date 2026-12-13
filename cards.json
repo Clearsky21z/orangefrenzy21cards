@@ -6887,6 +6887,27 @@
     "backImage": "images/cards/2020-21-topps-chrome-sapphire-ucl-jadon-sancho-fs-js-future-stars-aqua-sapphire-refractor-back.jpg"
   },
   {
+    "id": "2020-21-topps-chrome-steve-aoki-ucl-giovanni-reyna-nf-gr-neon-futures-orange-refractor",
+    "player": "Giovanni Reyna",
+    "clubCountry": "Borussia Dortmund",
+    "category": "Football/Soccer",
+    "season": "2020-21",
+    "set": "2020-21 Topps Chrome Steve Aoki UCL",
+    "cardNumber": "NF-GR",
+    "parallel": "Neon Futures - Orange Refractor",
+    "parallelColor": "#f36b00",
+    "serial": "21/25",
+    "note": null,
+    "auto": false,
+    "relic": false,
+    "graded": false,
+    "gradeCompany": null,
+    "grade": null,
+    "certification": null,
+    "frontImage": "images/cards/2020-21-topps-chrome-steve-aoki-ucl-giovanni-reyna-nf-gr-neon-futures-orange-refractor-front.jpg",
+    "backImage": "images/cards/2020-21-topps-chrome-steve-aoki-ucl-giovanni-reyna-nf-gr-neon-futures-orange-refractor-back.jpg"
+  },
+  {
     "id": "2020-21-topps-finest-bundesliga-julian-brandt-28-gold-refractor",
     "player": "Julian Brandt",
     "clubCountry": "Borussia Dortmund",
